@@ -1,0 +1,1 @@
+It is desired to integrate the raw logic plugin, like the one going to be added to RV-Monitor
